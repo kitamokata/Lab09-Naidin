@@ -23,19 +23,19 @@
 //     }
 // }
 
-int count = 0;
+// int count = 0;
 
-for (int ticket = 1; ticket <= 30; ticket++)
-{
-    if (ticket == 4 || ticket == 12 || ticket == 19)
-    {
-        count++;
-        continue;
-    }
+// for (int ticket = 1; ticket <= 30; ticket++)
+// {
+//     if (ticket == 4 || ticket == 12 || ticket == 19)
+//     {
+//         count++;
+//         continue;
+//     }
 
-    Console.WriteLine($"Первый доступный билет: {ticket},  пропущено билетов до него: {count}");
-    break;
-}
+//     Console.WriteLine($"Первый доступный билет: {ticket},  пропущено билетов до него: {count}");
+//     break;
+// }
 
 
 // for (; ; )
@@ -53,7 +53,7 @@ for (int ticket = 1; ticket <= 30; ticket++)
 
 
 //Самостоятельная работа
-// //Задание А
+//Задание А
 // Console.Write("Введите число: ");
 // int N = int.Parse(Console.ReadLine());
 // for (int num = 1; num <= N; num += 2)
@@ -61,3 +61,34 @@ for (int ticket = 1; ticket <= 30; ticket++)
 //     Console.WriteLine($"Число {num}");
 // }
 
+// Задача Б
+
+// for (int number1 = 100; number1 >= 0; number1 -= 10)
+// {
+//     Console.WriteLine(number1);
+// }
+
+// Вариант 7
+
+// for (int a = 1; a <= 5; a++)
+// {
+//     for (int b = 1; b <= 5; b++)
+//     {
+//         Console.WriteLine($"{a} + {b} = {a + b}");
+//     }
+// }
+// Console.WriteLine();
+
+// Вариант 10
+
+// for (int i = 1; i <= 5; i++)
+// {
+//     for (int j = 1; j <= 5; j++)
+//     {
+//         if (i + j == 6)
+//         {
+//             Console.WriteLine($"{i}, {j}");
+//             break;
+//         }
+//     }
+// }
